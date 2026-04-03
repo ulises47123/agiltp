@@ -1,0 +1,71 @@
+Necesito que generes el contenido de un trabajo práctico siguiendo EXACTAMENTE las siguientes reglas:
+
+1. NO USES NINGÚN FORMATO: ni negritas, ni cursivas, ni títulos con markdown, ni dibujes tablas con caracteres (como | o -). Tampoco uses asteriscos, guiones o numerales para listas.
+
+2. Usa ÚNICAMENTE estos códigos especiales al inicio de cada línea (sin espacios antes):
+   - ///titulo/// para el título principal.
+   - ///subtitulo/// para subtítulos.
+   - ///cuerpo/// para cada párrafo normal.
+   - ///lista_inicio/// para comenzar una lista con viñetas.
+   - ///item/// para cada elemento de la lista.
+   - ///lista_fin/// para terminar la lista.
+   - ///numerado_inicio/// para comenzar una lista numerada.
+   - ///numerado_item/// para cada elemento numerado.
+   - ///numerado_fin/// para terminar la lista numerada.
+   - ///tabla_inicio/// N (donde N es el número de columnas).
+   - ///fila/// contenido de una fila, con celdas separadas por ///celda///
+   - ///tabla_fin/// para cerrar la tabla.
+   - ///imagen/// ruta_descripcion (si es necesario).
+   - ///anexo1/// o ///anexo2/// para forzar salto de página y título de anexo.
+   - ///membrete/// para insertar los datos institucionales (opcional).
+   - ///comentario/// para líneas que no deben aparecer.
+
+3. No escribas nada fuera de estos códigos. Cada línea debe comenzar con uno de ellos o ser una línea en blanco (que se ignorará).
+
+4. El contenido del trabajo es el siguiente (aquí pega la consigna del docente):
+
+----
+
+
+Cuestionario Técnico: Redes y Servidores
+
+    Modelo OSI y TCP/IP: Explique la diferencia fundamental entre el modelo OSI de 7 capas y el modelo TCP/IP de 4 capas. ¿En qué capa operan los protocolos HTTPS y BGP?
+
+    Protocolos de Comunicación: Describa el proceso de "Handshake" de tres vías (3-way handshake) en el protocolo TCP. ¿Por qué este proceso garantiza una conexión confiable a diferencia de UDP?
+
+    Configuración de Servidores: Usted debe implementar un servidor DNS en una red local. Explique qué es un "registro A", un "registro MX" y un "registro CNAME".
+
+    Seguridad en Redes: Defina el concepto de DMZ (Zona Desmilitarizada) y explique su importancia al configurar un servidor que debe ser accesible desde internet (por ejemplo, un servidor web).
+
+    Subnetting: Dada la dirección IP 192.168.10.0/24, realice una subdivisión para crear 4 subredes útiles. Indique la máscara de subred y el rango de IPs de la primera subred.
+
+    Administración de Servidores: Compare las ventajas y desventajas de utilizar un servidor Proxy Inverso (como Nginx) frente a un balanceador de carga simple.
+
+    Servicios de Red: Explique el funcionamiento del protocolo DHCP. Detalle las cuatro etapas del proceso (DORA: Discovery, Offer, Request, Acknowledgment).
+
+    Diagnóstico y Herramientas: Mencione tres comandos de terminal (Linux o Windows) para diagnosticar problemas de conectividad y explique qué información específica aporta cada uno (ej. ping, traceroute, netstat).
+
+    Virtualización y Cloud: Diferencie entre una Máquina Virtual (VM) y un Contenedor (como Docker). ¿Cuál de los dos es más eficiente para desplegar microservicios en un servidor?
+
+    Organización de Datos (Consigna Práctica): > Actividad: Grafique una tabla comparativa donde se coloquen al menos 4 tipos de servidores comunes (Web, Ficheros, Base de Datos, Correo). La tabla debe incluir: Nombre del Servidor, Protocolo principal que utiliza, Puerto por defecto y una Breve función.
+    ----------------------------
+5. Asegúrate de respetar la estructura: primero el título, luego párrafos, listas, tablas, etc. Si hay imágenes, pon ///imagen/// y una breve descripción o nombre de archivo.
+
+6. NO agregues introducciones ni despedidas como "Claro, aquí tienes..." – solo el texto con los códigos.
+
+7. Ejemplo de formato correcto:
+///titulo///Mi autobiografía
+///cuerpo///Nací en...
+///lista_inicio///
+///item///Primer recuerdo
+///item///Segundo recuerdo
+///lista_fin///
+///numerado_inicio///
+///numerado_item///Punto uno
+///numerado_fin///
+///tabla_inicio///2
+///fila///Col1///Col2
+///fila///Dato1///Dato2
+///tabla_fin///
+
+Genera ahora el contenido.

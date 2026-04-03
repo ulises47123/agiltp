@@ -1,0 +1,10 @@
+PROYECTO: Generador de Carátulas I.E.S. N° 5
+LENGUAJE: Python 3.11
+LIBRERÍA: python-docx
+
+INSTRUCCIONES:
+1. Asegurar que 'icono.png' esté en la carpeta.
+2. Configurar materias en 'materias.txt' (Formato Materia:Docente).
+3. Ejecutar 'python3 principal.py'.
+4. Ingresar el número de materia deseada.
+5. Los nombres se corrigen automáticamente a mayúsculas iniciales.

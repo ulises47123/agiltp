@@ -1,0 +1,48 @@
+///titulo///Cuestionario Tecnico: Redes y Servidores
+///cuerpo///El modelo OSI es un marco conceptual de 7 capas que estandariza las funciones de red de manera teorica, mientras que TCP/IP es un modelo practico de 4 capas en el que se basa internet. La diferencia fundamental es que TCP/IP combina varias capas de OSI (Sesion, Presentacion y Aplicacion) en una sola capa de Aplicacion.
+///lista_inicio///
+///item///HTTPS opera en la capa de Aplicacion de ambos modelos.
+///item///BGP opera en la capa de Aplicacion, aunque se encarga del enrutamiento entre sistemas autonomos.
+///lista_fin///
+///subtitulo///Protocolos de Comunicacion y Handshake TCP
+///cuerpo///El 3-way handshake de TCP consiste en el intercambio de tres paquetes: SYN (el cliente solicita conexion), SYN-ACK (el servidor confirma y solicita al cliente) y ACK (el cliente confirma). Este proceso garantiza una conexion confiable porque asegura que ambos extremos esten listos y sincronizados antes de enviar datos, a diferencia de UDP que envia paquetes sin verificar la recepcion.
+///subtitulo///Configuracion de Servidores DNS
+///lista_inicio///
+///item///Registro A: Asocia un nombre de dominio con una direccion IPv4.
+///item///Registro MX: Especifica los servidores encargados de recibir correos electronicos para el dominio.
+///item///Registro CNAME: Crea un alias para un nombre de dominio existente (nombre canonico).
+///lista_fin///
+///subtitulo///Seguridad en Redes: DMZ
+///cuerpo///Una DMZ es una subred aislada que contiene los servicios de una organizacion que estan expuestos a una red externa no confiable como internet. Su importancia radica en que actua como una barrera: si un servidor web en la DMZ es comprometido, el atacante aun debe superar otras defensas para llegar a la red local interna.
+///subtitulo///Subnetting
+///cuerpo///Para la direccion 192.168.10.0/24, para crear 4 subredes se necesitan pedir prestados 2 bits de host (2^2 = 4).
+///lista_inicio///
+///item///Nueva mascara de subred: 255.255.255.192 (/26).
+///item///Rango de la primera subred: 192.168.10.0 a 192.168.10.63.
+///lista_fin///
+///subtitulo///Administracion de Servidores: Proxy Inverso vs Balanceador
+///cuerpo///Un Proxy Inverso como Nginx ofrece ventajas en seguridad, cache de contenido y terminacion SSL, pero puede ser un punto unico de fallo si no esta redundado. Un balanceador de carga simple se especializa exclusivamente en distribuir el trafico entre servidores para maximizar la disponibilidad y capacidad de respuesta.
+///subtitulo///Servicios de Red: Proceso DHCP (DORA)
+///numerado_inicio///
+///numerado_item///Discovery: El cliente busca servidores DHCP disponibles en la red.
+///numerado_item///Offer: El servidor ofrece una configuracion de IP al cliente.
+///numerado_item///Request: El cliente solicita formalmente la IP ofrecida.
+///numerado_item///Acknowledgment: El servidor confirma la asignacion y entrega los parametros finales.
+///numerado_fin///
+///subtitulo///Diagnostico y Herramientas
+///lista_inicio///
+///item///ping: Verifica la conectividad basica y el tiempo de respuesta (latencia).
+///item///traceroute: Muestra la ruta y los saltos que sigue un paquete hasta su destino.
+///item///netstat: Muestra las conexiones de red activas, tablas de rutas y estadisticas de interfaces.
+///lista_fin///
+///subtitulo///Virtualizacion y Cloud
+///cuerpo///Una Maquina Virtual incluye un sistema operativo completo y kernel propio corriendo sobre un hipervisor, mientras que un Contenedor comparte el kernel del sistema operativo anfitrion y solo empaqueta la aplicacion y sus dependencias. Los contenedores son mas eficientes para microservicios debido a su bajo consumo de recursos y rapidez de despliegue.
+///subtitulo///Organizacion de Datos: Tabla Comparativa de Servidores
+///tabla_inicio///4
+///fila///Nombre del Servidor///Protocolo///Puerto///Funcion
+///fila///Web///HTTP / HTTPS///80 / 443///Aloja y entrega paginas web a navegadores.
+///fila///Ficheros///FTP / SMB///21 / 445///Almacena y gestiona archivos para acceso compartido.
+///fila///Base de Datos///SQL / MySQL///3306///Almacenamiento y consulta estructurada de datos.
+///fila///Correo///SMTP / IMAP///25 / 143///Gestiona el envio y recepcion de mensajes electronicos.
+///tabla_fin///
+///imagen///diagrama_tipos_servidores_red
